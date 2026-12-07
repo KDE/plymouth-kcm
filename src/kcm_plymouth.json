@@ -48,6 +48,7 @@
         "Description[tr]": "Plymouth önyükleme açılış ekranı seç",
         "Description[ug]": "Plymouth قوزغىتىش مەرھابا ئېكرانى تاللىنىدۇ",
         "Description[uk]": "Вибір зображення для екрана вітання Plymouth",
+        "Description[uz]": "Plymouth yuklaniş ekranini tanlang",
         "Description[zh_CN]": "选择 Plymouth 开机屏幕",
         "Description[zh_TW]": "選擇 Plymouth 開機啟動畫面",
         "Icon": "preferences-desktop-display",
@@ -99,6 +100,7 @@
         "Name[tr]": "Önyükleme Açılış Ekranı",
         "Name[ug]": "قوزغىتىش مەرھابا ئېكرانى",
         "Name[uk]": "Екран вітання під час завантаження",
+        "Name[uz]": "Yuklaniş ekrani",
         "Name[zh_CN]": "开机屏幕",
         "Name[zh_TW]": "開機啟動畫面",
         "ServiceTypes": [
@@ -146,6 +148,7 @@
     "X-KDE-Keywords[tr]": "plymouth,splash,açılış ekranı,önyükleme ekranı,önyükleme açılışı,önyükleme logosu,önyükleme teması,başlangıç,tema,görsel,deri,skin,ilklendir,başlat,ilklendirme,başlangıç",
     "X-KDE-Keywords[ug]": "plymouth,splash,splash screen,boot splash,boot logo,boot theme,startup,start-up,start up,theme,visual,skin,boot up,boot-up,initialize,initialization,ئېكرانى,مەرھابا ئۆرنىكى,قوزغىتىش,باشلاش,يۈكلەش,باشلىنىش ئېكرانى,يۈكلەش ئېكرانى,تۇغ,باشلا ئېكرانى,خۇش كەلدىڭىز ئېكرانى,قوزغىتىش سىنبەلگىسى,كۆرۈنۈشچان,ئۆرنەك,دەسلەپلەشتۈرۈش",
     "X-KDE-Keywords[uk]": "plymouth,splash,splash screen,boot splash,boot logo,boot theme,startup,start-up,start up,theme,visual,skin,boot up,boot-up,initialize,initialization,плімут,вітання,вітальна сторінка,вітальне вікно,завантаження,вітальний екран,вітання при завантаженні,логотип завантаження,тема завантаження,запуск,тема,візуальний,шкірка,оболонка,завантаження,ініціалізація,започаткування",
+    "X-KDE-Keywords[uz]": "plymouth,splash,yuklaniş ekrani,boot splash,yuklaniş logotipi,yuklaniş mavzusi,işga tuşiş,mavzu,vizual,qobiq",
     "X-KDE-Keywords[zh_CN]": "plymouth,splash,splash screen,boot splash,boot logo,boot theme,startup,start-up,start up,theme,visual,skin,boot up,boot-up,initialize,initialization,huanyingpingmu,kaijipingmu,kaijitubiao,kaijibiaozhi,kaijizhuti,kaiji,zhuti,shijuexiaoguo,shijue,pifu,chushihua,开机屏幕,开机图标,开机标识,开机主题,开机主题,视觉效果,视觉,皮肤,初始化",
     "X-KDE-Keywords[zh_TW]": "plymouth,啟動畫面,啟動,開機,開機畫面,開機圖示,開機主題,主題",
     "X-KDE-ParentApp": "kcontrol",
