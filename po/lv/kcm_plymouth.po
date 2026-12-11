@@ -21,17 +21,17 @@ msgstr ""
 #: helper.cpp:57 helper.cpp:110 helper.cpp:138 helper.cpp:324
 #, kde-format
 msgid "Cannot start update-alternatives."
-msgstr "Neizdodas uzsākt atjaunināt alternatīvas."
+msgstr "Neizdodas palaist „update-alternatives“."
 
 #: helper.cpp:62 helper.cpp:115 helper.cpp:143 helper.cpp:329
 #, kde-format
 msgid "update-alternatives failed to run."
-msgstr "neizdevās palaist alternatīvu atjaunināšanu."
+msgstr "Neizdevās palaist „update-alternatives“."
 
 #: helper.cpp:69 helper.cpp:123 helper.cpp:150 helper.cpp:337
 #, kde-format
 msgid "update-alternatives returned with error condition %1."
-msgstr "alternatīvu atjaunināšana atgrieza kļūdu „%1“."
+msgstr "„update-alternatives“ atgrieza kļūdu „%1“."
 
 #: helper.cpp:82
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "Neizdodas autentificēt/izpildīt darbību: %1, %2"
 #, kde-format
 msgctxt "@action:button as in, get new Plymouth boot splash screens"
 msgid "Get New…"
-msgstr "Iegūt jaunu..."
+msgstr "Iegūt jaunus…"
 
 #: ui/main.qml:55
 #, kde-format
